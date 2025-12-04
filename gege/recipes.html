@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Рецепты блюд - Кулинарный Мир</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Навигационное меню -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">🍳 Кулинарный Мир</a>
+                <button class="menu-toggle" aria-label="Меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="recipes.html" class="active">Рецепты</a></li>
+                    <li><a href="reviews.html">Обзоры продуктов</a></li>
+                    <li><a href="nutrition.html">Советы по питанию</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Заголовок страницы -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="fade-in">Рецепты блюд</h1>
+            <p class="fade-in-delay">Откройте для себя коллекцию вкусных и проверенных рецептов</p>
+        </div>
+    </section>
+
+    <!-- Фильтры и поиск -->
+    <section class="recipes-filters">
+        <div class="container">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Поиск рецептов..." class="search-input">
+                <button class="search-btn">🔍</button>
+            </div>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">Все</button>
+                <button class="filter-btn" data-category="breakfast">Завтраки</button>
+                <button class="filter-btn" data-category="lunch">Обеды</button>
+                <button class="filter-btn" data-category="dinner">Ужины</button>
+                <button class="filter-btn" data-category="dessert">Десерты</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Сетка рецептов -->
+    <section class="recipes-grid-section">
+        <div class="container">
+            <div id="recipesContainer" class="recipes-grid">
+                <!-- Рецепты будут загружены динамически через JavaScript -->
+            </div>
+            <div id="loadingIndicator" class="loading">Загрузка рецептов...</div>
+            <div id="noResults" class="no-results" style="display: none;">
+                <p>Рецепты не найдены. Попробуйте изменить параметры поиска.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🍳 Кулинарный Мир</h3>
+                    <p>Ваш источник вдохновения для кулинарных экспериментов</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="recipes.html">Рецепты</a></li>
+                        <li><a href="reviews.html">Обзоры</a></li>
+                        <li><a href="nutrition.html">Советы</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p>Email: info@culinaryworld.ru</p>
+                    <p>Телефон: +7 (999) 123-45-67</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Кулинарный Мир. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="recipes.js"></script>
+</body>
+</html>
+
